@@ -1,0 +1,1 @@
+Carbon Steel has many uses in the culinary world, from cutlery that can be honed to surgical sharpness to high quality cooking vessels like woks.
