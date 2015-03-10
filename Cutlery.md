@@ -1,1 +1,2 @@
-Cooking requires good knife skills and high quality cutlery.
+Cooking requires good knife skills and high quality cutlery.  A butcher's Cleaver can be used when harvesting meat from cows, pigs and sheep to gain specialized cuts of meat.  
+![Cleaver](https://github.com/denn0134/CulinaryCraft/blob/master/wiki/images/Cleaver.png)
