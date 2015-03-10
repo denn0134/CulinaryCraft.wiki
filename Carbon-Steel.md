@@ -1,1 +1,1 @@
-Carbon Steel has many uses in the culinary world, from cutlery that can be honed to surgical sharpness to high quality cooking vessels like woks.
+Carbon Steel has many uses in the culinary world, from cutlery that can be honed to surgical sharpness to high quality cooking vessels like woks.  Combine iron or steel with pure carbon to make Carbon Steel Blend which can be smelted into Carbon Steel.
