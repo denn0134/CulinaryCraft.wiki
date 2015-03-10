@@ -1,1 +1,1 @@
-*[Home](https://github.com/denn0134/CulinaryCraft/wiki)
+* [Home](https://github.com/denn0134/CulinaryCraft/wiki)
